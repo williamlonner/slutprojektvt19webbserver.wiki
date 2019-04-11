@@ -30,3 +30,14 @@ Det som var extra svårt idag var att göra ett ordentligt ER-diagram och ett or
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag se till att lägga till en produktlista på hemsidan så att kunder kan köpa något och att den som äger hemsidan kan se tillagda ordrar på en annan sida. 
+
+2019-04-11
+
+## Vad har jag gjort idag?
+Idag har jag utvecklat en produktsida som visar alla produkter från databasen. När man väljer att klicka på en produkt så visas det nu information om produkten och du kan se en bild av produkten och du kan välja att lägga till ett valfritt antal till din kundvagn. Jag har även börjat på en kundvagnsfunktion så att alla produkter som en särskild kund har valt läggs till i kundvagnen.
+
+## Vad var svårt?
+Det som var svårt var att se till så att all kod som visar produkterna var generell. Då behövde jag använda mig av session[:id] för produkten och kunden så att när en kund loggade in så visades allt innehåll med alla produktid:n. Sedan när jag klickade på en produkt så var det svårt att få till så att endast en produkts information visades. Detta var något jag arbetade mycket med.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta att göra en fungerande kundvagn som kunder jag lägga till och ta bort produkter ifrån samt att de skall kunna checka ut med varorna. Jag ska även börja på en sida för admin där ägaren kan lägga till en produkt för kunder m.m.
