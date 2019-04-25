@@ -41,3 +41,14 @@ Det som var svårt var att se till så att all kod som visar produkterna var gen
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag fortsätta att göra en fungerande kundvagn som kunder jag lägga till och ta bort produkter ifrån samt att de skall kunna checka ut med varorna. Jag ska även börja på en sida för admin där ägaren kan lägga till en produkt för kunder m.m.
+
+2019-04-25
+
+## Vad har jag gjort idag?
+Idag har jag bestämt mig för att utveckla ett annat slutprojekt. Jag har därmed gjort min sista push för det gamla projektet och jag har fortsatt med mitt nya som jag tidigare utvecklat en del på under min fritid. Jag har därmed ändrat min projektplan och sett till så att den senaste versionen av min kod ligger uppe på github. Under lektionen har jag även sett till att städa upp alla mina namn i databasen och i koden för hemsidan så att de stämmer och är korrekt. Jag har även utvecklat ett eget kommentarsfält för varje event så att man kan se namnet på den som lagt kommentaren och så att man kan se kommentaren för varje specifikt inlägg. 
+
+## Vad var svårt?
+Det som var svårt var att städa upp min kod så att allt såg snyggt och bra ut. Jag satt även ett tag med att få kommentarsfältet att fungera men har tillslut lyckats visa namnet på de som skrivit kommentaren och med att visa själva kommentaren.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag försöka se till så att min join-knapp fungerar korrekt så att en användare endast kan gå med en gång. Jag ska även se till så att knappen ändrar utseende om du redan har gått med i eventet samt att du ska kunna gå ur eventet. Då ska jag även se till så att ägaren av eventet kan se vilka som har gått med i ditt event m.m. 
