@@ -52,3 +52,14 @@ Det som var svårt var att städa upp min kod så att allt såg snyggt och bra u
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag försöka se till så att min join-knapp fungerar korrekt så att en användare endast kan gå med en gång. Jag ska även se till så att knappen ändrar utseende om du redan har gått med i eventet samt att du ska kunna gå ur eventet. Då ska jag även se till så att ägaren av eventet kan se vilka som har gått med i ditt event m.m. 
+
+2019-05-02
+
+## Vad har jag gjort idag?
+Idag har jag försökt att färdigställa mitt projekt så att man kan gå med endast en gång i ett event och så att man efter att man har gått med kan gå ur eventet om man skulle vilja. Jag har även frågat vad som saknades i mitt projekt för att kunna arbeta med att färdigställa projektet då det idag var sista lektionen vi fick på oss att arbeta med projektet. 
+
+## Vad var svårt?
+Det som var svårt och som jag fortfarande inte har lyckats med är att visa rätt knapp då man har registrerat att en "user" har gått med i eventet en gång. Om en person har gått med så ska ju knappen under ett event ändras från join till un join och det har just nu inte fungerat som det ska. 
+
+## Vad ska jag göra nästa gång?
+Nästa gång blir det inget för vi är klara med projektet men antagligen så kommer jag att behöva komplettera projektet då jag inte har lagt så mycket fokus på undantagshantering.
